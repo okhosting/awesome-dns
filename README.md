@@ -148,6 +148,10 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [TheOmniKit Domain Health Check](https://theomnikit.com/dev/domain-health-check) - Checks a domain's MX, SPF, DMARC, DKIM, BIMI, MTA-STS, DNSSEC and blocklists in one go. Free, no account, runs in the browser over DNS-over-HTTPS (Cloudflare or Google).
 
+[NameOcean DNS Propagation Checker](https://nameocean.net/tools/dns-propagation/) - Compares a record's answers from 19 public resolvers worldwide with the domain's own nameservers. Free, no account.
+
+[NameOcean Email DNS Checker](https://nameocean.net/tools/email-dns-checker/) - Checks a domain's MX, SPF, DKIM and DMARC records and whether its outgoing mail can pass authentication. Free, no account.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
