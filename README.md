@@ -152,6 +152,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [NameOcean Email DNS Checker](https://nameocean.net/tools/email-dns-checker/) - Checks a domain's MX, SPF, DKIM and DMARC records and whether its outgoing mail can pass authentication. Free, no account.
 
+[ALink Tools](https://tools.alinkgram.com/?cat=webmaster#all-tools) - Free browser-based DNS lookup, propagation and DNSSEC checks, plus SPF, DKIM and DMARC. No account required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
