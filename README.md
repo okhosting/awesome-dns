@@ -154,6 +154,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [ALink Tools](https://tools.alinkgram.com/?cat=webmaster#all-tools) - Free browser-based DNS lookup, propagation and DNSSEC checks, plus SPF, DKIM and DMARC. No account required.
 
+[12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker?utm_source=awesome-dns&utm_medium=github-list) - Compares a record's answer from the domain's nameservers with Google, Cloudflare and Quad9 in New York, Amsterdam and Tel Aviv, and shows how long the old answer stays cached. Free, no signup required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
