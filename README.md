@@ -156,6 +156,16 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker?utm_source=awesome-dns&utm_medium=github-list) - Compares a record's answer from the domain's nameservers with Google, Cloudflare and Quad9 in New York, Amsterdam and Tel Aviv, and shows how long the old answer stays cached. Free, no signup required.
 
+[Broadcast MX Lookup](https://sendbroadcast.net/tools/free-mx-lookup) - Shows a domain's MX records in priority order with their IPs and the mailbox provider, and flags records that stop mail arriving. Free, no signup.
+
+[Broadcast DKIM Checker](https://sendbroadcast.net/tools/free-dkim-checker) - Checks a DKIM record by selector or scans common provider selectors, and reports the key type, key length and any problems. Free, no signup.
+
+[Broadcast MTA-STS Checker](https://sendbroadcast.net/tools/free-mta-sts-checker) - Checks the MTA-STS record and policy file, MX coverage and TLS-RPT, and generates the records and policy. Free, no signup.
+
+[Broadcast BIMI Checker](https://sendbroadcast.net/tools/free-bimi-checker) - Checks the BIMI record, the DMARC policy it needs, the SVG logo and the mark certificate, and generates a BIMI record. Free, no signup.
+
+[Broadcast SPF Record Generator](https://sendbroadcast.net/tools/free-spf-record-generator) - Checks a live SPF record for duplicates and the 10-lookup limit, or builds a new one. The [DMARC record generator](https://sendbroadcast.net/tools/free-dmarc-record-generator) builds a DMARC record with a policy and reporting addresses. Free, no signup.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
