@@ -156,6 +156,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [12happy DNS Propagation Checker](https://www.12hpy.com/tools/dns-propagation-checker?utm_source=awesome-dns&utm_medium=github-list) - Compares a record's answer from the domain's nameservers with Google, Cloudflare and Quad9 in New York, Amsterdam and Tel Aviv, and shows how long the old answer stays cached. Free, no signup required.
 
+[AttackScout](https://attackscout.com/) - External security audit of a domain: DNS records, SPF/DMARC, certificates, HTTP headers and end-of-life software. Free tier; paid plan for daily re-audit of monitored domains.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
