@@ -158,6 +158,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [AttackScout](https://attackscout.com/) - External security audit of a domain: DNS records, SPF/DMARC, certificates, HTTP headers and end-of-life software. Free tier; paid plan for daily re-audit of monitored domains.
 
+[Broadcast free email DNS tools](https://sendbroadcast.net/tools) - Free, no-signup tools for email DNS: MX lookup (records in priority order, their IPs and the mailbox provider), DKIM checker (by selector or a scan of common provider selectors), MTA-STS checker (record, policy file, MX coverage and TLS-RPT, plus generated records), BIMI checker (record, DMARC policy, SVG logo and mark certificate), SPF checker and generator (duplicates and the 10-lookup limit), DMARC record generator, and an SPF/DKIM/DMARC check in one lookup.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
