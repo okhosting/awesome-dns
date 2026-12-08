@@ -22,13 +22,10 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [NodeRings](https://noderings.com/product/dns) - Free hosted authoritative DNS and GeoDNS included with a NodeRings account, with anycast nameservers, DNSSEC, and answers by continent, country, or region.
 
-[SecondDNS](https://secondns.com/) - Secondary (slave) DNS with automatic AXFR/IXFR zone sync, NOTIFY, and failover. One-command integrations for cPanel/WHM, Plesk, DirectAdmin, and CyberPanel. Free 3-month trial.
-
 [nsupdate.info](https://www.nsupdate.info/) - nsupdate.info is a free dynamic DNS service. nsupdate.info is also the name of the software used to implement it. If you like, you can use it to host the service on your own server.
 
 [NetworkWhois DNS Propagation](https://networkwhois.com/dns-propagation) - Check DNS propagation across multiple public resolvers and locations.
 [ARZHOST DNS Propagation Checker](https://arzhost.com/tools/dns-propagation-checker/) - Check and compare DNS records across multiple public resolvers and inspect resolver responses and status.
-[DNS Propagation Checker](https://github.com/rockswang/dns-propagation-checker) - Open-source DNS propagation checker with 10+ global DNS servers, supports A/AAAA/CNAME/MX/NS/TXT records. (GitHub)
 [CheckIfSiteDown DNS Propagation](https://checkifsitedown.com/tools/dns-propagation) - Free DNS propagation checker that compares a domain's answers from 12 public resolvers and its own nameservers, plus a DNS record lookup (A, AAAA, MX, TXT, NS, CNAME, SOA, CAA, PTR) at /tools/dns-lookup. No signup required.
 
 [digga](https://github.com/maaaathis/digga) - Free and open-source domain and infrastructure research toolkit for DNS, RDAP, WHOIS, subdomain discovery, email authentication, and TLS certificate inspection. No signup required. (GitHub)
@@ -44,13 +41,9 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [DMARCPro](https://tools.postsyncapp.com) - Free, client-side RFC 9989 DMARC generator and RFC 7208 SPF merger with recursive 10-lookup tracker and live Cloudflare & Google DoH inspection. No signup required.
 
-[DNSai](https://dnsai.app/) - AI-era DNS & email-security toolkit: DNS/WHOIS lookup, SPF analyzer, DKIM selector discovery, DMARC and blacklist checks, plus a free API and remote MCP server for AI assistants. Free, no signup required.
-
 [MyIPScan DKIM Checker](https://myipscan.net/tools/email-security/dkim-checker/) - Free DKIM lookup that checks 40 common selectors from the browser and reports key type, key length and revoked or test keys. No signup required.
 
 [net-benchmark](https://github.com/net-benchmark/net-benchmark) - DNS/HTTP/SSL benchmarking CLI with DoH, DoT, DNSSEC validation and full timing breakdown.
-
-[DomScan](https://domscan.io/) - Domain intelligence with free DNS, WHOIS/RDAP, SSL and DNS propagation lookup tools, plus an API and MCP server for domain availability, valuation and brand protection.
 
 [Whisper](https://whisper.online) - Attribute any address or hostname from the IANA root: reverse DNS, public RDAP and DANE/TLSA pins in DNSSEC-signed DNS, plus a per-tenant DoH resolver with policy. Free API and an MCP server for AI assistants, no signup required.
 
