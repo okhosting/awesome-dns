@@ -159,6 +159,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [DMARC Checker by AusBizStack](https://apify.com/ausbizstack/dmarc-checker) - Bulk DMARC, SPF and DKIM checker for lists of domains: record and policy, SPF 10-lookup count, DKIM selectors, BIMI, MTA-STS, a spoofing risk score and copy-paste DNS fixes. API, n8n, Make and MCP access. Pay per domain on Apify (free plan includes monthly credit); failed domains are free.
 
+[dotdig](https://github.com/voidd0/dotdig) - Open-source (MIT) Node.js CLI that looks up A, AAAA, MX, TXT, NS, CNAME, SOA, PTR, SRV and CAA records, optionally through a public resolver (Cloudflare, Google, Quad9, OpenDNS) or a resolver IP, with JSON output. No dependencies.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
