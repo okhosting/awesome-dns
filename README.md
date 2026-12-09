@@ -161,6 +161,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [mailpassed SPF 10-lookup study](https://mailpassed.com/research/spf-10-lookup-limit-top-100k) - Free report on the SPF records of the Tranco top 100,000 domains (DNS scan of 25 Oct 2026): how many use 9 or 10 of the 10 DNS lookups SPF allows, how many are already over the limit or include a name that no longer resolves, and which provider includes cost the most lookups. Totals only; the data (CC BY 4.0) and scanner (MIT) are open.
 
+[PendingDelete.net](https://pendingdelete.net/) - Free lists of domain names in pending delete (the last five days before the registry deletes a name and anyone can register it), with each name's drop time, registrar, age and linking-domain count, plus the names released in the last 90 days. Advanced search, CSV export and a read-only MCP server. No signup required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
