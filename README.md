@@ -157,6 +157,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Orbit Security](https://github.com/CmfH009/Orbit-Security) - Open-source passive DNS and perimeter auditor (Python CLI and zero-backend browser RFC-8484 DoH scanner at [orbit-security.pages.dev](https://orbit-security.pages.dev/)) checking 52 SaaS dangling CNAME takeover providers, RFC 7489 DMARC, SPF 10-lookup trees, CAA, and crt.sh Certificate Transparency shadow certs. No signup required.
 
+[DMARC Checker by AusBizStack](https://apify.com/ausbizstack/dmarc-checker) - Bulk DMARC, SPF and DKIM checker for lists of domains: record and policy, SPF 10-lookup count, DKIM selectors, BIMI, MTA-STS, a spoofing risk score and copy-paste DNS fixes. API, n8n, Make and MCP access. Pay per domain on Apify (free plan includes monthly credit); failed domains are free.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
