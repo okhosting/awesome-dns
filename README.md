@@ -159,6 +159,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [DMARC Checker by AusBizStack](https://apify.com/ausbizstack/dmarc-checker) - Bulk DMARC, SPF and DKIM checker for lists of domains: record and policy, SPF 10-lookup count, DKIM selectors, BIMI, MTA-STS, a spoofing risk score and copy-paste DNS fixes. API, n8n, Make and MCP access. Pay per domain on Apify (free plan includes monthly credit); failed domains are free.
 
+[mailpassed SPF 10-lookup study](https://mailpassed.com/research/spf-10-lookup-limit-top-100k) - Free report on the SPF records of the Tranco top 100,000 domains (DNS scan of 25 Oct 2026): how many use 9 or 10 of the 10 DNS lookups SPF allows, how many are already over the limit or include a name that no longer resolves, and which provider includes cost the most lookups. Totals only; the data (CC BY 4.0) and scanner (MIT) are open.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
