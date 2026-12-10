@@ -163,6 +163,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [PendingDelete.net](https://pendingdelete.net/) - Free lists of domain names in pending delete (the last five days before the registry deletes a name and anyone can register it), with each name's drop time, registrar, age and linking-domain count, plus the names released in the last 90 days. Advanced search, CSV export and a read-only MCP server. No signup required.
 
+[DNS Clinic](https://www.dnsclinic.com/) - Free DNS operator toolkit: zone and DNSSEC health, HTTPS/TLS (including post-quantum key exchange), SPF/DKIM/DMARC, SMTP DANE and MTA-STS, plus deploy helpers that turn live checks into CAA, DNSSEC, TLSA/DANE rollover, OpenPGP/WKD and security.txt records you can publish. RFC-backed knowledge base. No signup required for the public tools.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
