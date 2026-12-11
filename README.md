@@ -159,6 +159,14 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [DMARC Checker by AusBizStack](https://apify.com/ausbizstack/dmarc-checker) - Bulk DMARC, SPF and DKIM checker for lists of domains: record and policy, SPF 10-lookup count, DKIM selectors, BIMI, MTA-STS, a spoofing risk score and copy-paste DNS fixes. API, n8n, Make and MCP access. Pay per domain on Apify (free plan includes monthly credit); failed domains are free.
 
+[mailpassed SPF 10-lookup study](https://mailpassed.com/research/spf-10-lookup-limit-top-100k) - Free report on the SPF records of the Tranco top 100,000 domains (DNS scan of 25 Oct 2026): how many use 9 or 10 of the 10 DNS lookups SPF allows, how many are already over the limit or include a name that no longer resolves, and which provider includes cost the most lookups. Totals only; the data (CC BY 4.0) and scanner (MIT) are open.
+
+[PendingDelete.net](https://pendingdelete.net/) - Free lists of domain names in pending delete (the last five days before the registry deletes a name and anyone can register it), with each name's drop time, registrar, age and linking-domain count, plus the names released in the last 90 days. Advanced search, CSV export and a read-only MCP server. No signup required.
+
+[DNS Clinic](https://www.dnsclinic.com/) - Free DNS operator toolkit: zone and DNSSEC health, HTTPS/TLS (including post-quantum key exchange), SPF/DKIM/DMARC, SMTP DANE and MTA-STS, plus deploy helpers that turn live checks into CAA, DNSSEC, TLSA/DANE rollover, OpenPGP/WKD and security.txt records you can publish. RFC-backed knowledge base. No signup required for the public tools.
+
+[500Toolbox MCP Server](https://www.500toolbox.com/api/mcp) - Hosted MCP server with a dns-lookup tool for DNS record lookups, plus ssl-check, ip-lookup, reverse-ip and ping among 30 tools. Endpoint https://api.500toolbox.com/api/v1/mcp (npm @500toolbox/mcp). Free tier: 100 credits a month plus 200 welcome credits, then pay per successful call, no subscription.
+
 [dotdig](https://github.com/voidd0/dotdig) - Open-source (MIT) Node.js CLI that looks up A, AAAA, MX, TXT, NS, CNAME, SOA, PTR, SRV and CAA records, optionally through a public resolver (Cloudflare, Google, Quad9, OpenDNS) or a resolver IP, with JSON output. No dependencies.
 
 ## Contributions welcome
