@@ -165,6 +165,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [DNS Clinic](https://www.dnsclinic.com/) - Free DNS operator toolkit: zone and DNSSEC health, HTTPS/TLS (including post-quantum key exchange), SPF/DKIM/DMARC, SMTP DANE and MTA-STS, plus deploy helpers that turn live checks into CAA, DNSSEC, TLSA/DANE rollover, OpenPGP/WKD and security.txt records you can publish. RFC-backed knowledge base. No signup required for the public tools.
 
+[500Toolbox MCP Server](https://www.500toolbox.com/api/mcp) - Hosted MCP server with a dns-lookup tool for DNS record lookups, plus ssl-check, ip-lookup, reverse-ip and ping among 30 tools. Endpoint https://api.500toolbox.com/api/v1/mcp (npm @500toolbox/mcp). Free tier: 100 credits a month plus 200 welcome credits, then pay per successful call, no subscription.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
