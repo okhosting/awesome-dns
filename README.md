@@ -171,6 +171,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [dotdig](https://github.com/voidd0/dotdig) - Open-source (MIT) Node.js CLI that looks up A, AAAA, MX, TXT, NS, CNAME, SOA, PTR, SRV and CAA records, optionally through a public resolver (Cloudflare, Google, Quad9, OpenDNS) or a resolver IP, with JSON output. No dependencies.
 
+[BestIPHider DNS Leak Test](https://bestiphider.com/dns-leak-test/) - Free DNS leak test that asks the browser to look up a one-time name at bash.ws and lists the DNS resolvers that answered, so you can compare results with a VPN off and on. No signup required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
