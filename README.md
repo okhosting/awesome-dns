@@ -171,6 +171,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [dotdig](https://github.com/voidd0/dotdig) - Open-source (MIT) Node.js CLI that looks up A, AAAA, MX, TXT, NS, CNAME, SOA, PTR, SRV and CAA records, optionally through a public resolver (Cloudflare, Google, Quad9, OpenDNS) or a resolver IP, with JSON output. No dependencies.
 
+[QuantaScan](https://quantashield.org/quantascan/?utm_source=github&utm_medium=directory&utm_campaign=quantascan_launch) - Free, no-signup check of one domain: SPF with the 10-lookup limit, DKIM at common selectors, DMARC policy and report address, MX, DNSSEC validation and CAA, plus TLS 1.0 to 1.3, the certificate, HSTS and hybrid ML-KEM key exchange. Each finding comes with a plain-English fix, and results have a share link for 30 days.
+
 [BestIPHider DNS Leak Test](https://bestiphider.com/dns-leak-test/) - Free DNS leak test that asks the browser to look up a one-time name at bash.ws and lists the DNS resolvers that answered, so you can compare results with a VPN off and on. No signup required.
 
 ## Contributions welcome
