@@ -177,6 +177,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [AuthFix](https://authfix.app) - Free SPF, DKIM, DMARC and MX checker with a 0-100 score and plain-English findings and fixes, plus a free public JSON API and remote MCP server ([developers](https://authfix.app/developers)). No signup required. Freemium: optional paid Fix Kit ($59 once) and Watch monitoring ($15/month).
 
+[QuorumProof DMARC & SPF Checkers](https://quorumproof.com/tools/dmarc-checker/) - Free browser lookup for published DMARC TXT records (p, sp, adkim, aspf, rua) and draft policy testing before DNS changes, alongside a companion [SPF Checker](https://quorumproof.com/tools/spf-checker/) and full [Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) (DMARC, SPF, DNSSEC, CAA, SMTP TLS-RPT). No signup required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
