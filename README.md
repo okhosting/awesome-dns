@@ -175,6 +175,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [BestIPHider DNS Leak Test](https://bestiphider.com/dns-leak-test/) - Free DNS leak test that asks the browser to look up a one-time name at bash.ws and lists the DNS resolvers that answered, so you can compare results with a VPN off and on. No signup required.
 
+[AuthFix](https://authfix.app) - Free SPF, DKIM, DMARC and MX checker with a 0-100 score and plain-English findings and fixes, plus a free public JSON API and remote MCP server ([developers](https://authfix.app/developers)). No signup required. Freemium: optional paid Fix Kit ($59 once) and Watch monitoring ($15/month).
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
