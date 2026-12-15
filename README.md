@@ -179,6 +179,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [QuorumProof DMARC & SPF Checkers](https://quorumproof.com/tools/dmarc-checker/) - Free browser lookup for published DMARC TXT records (p, sp, adkim, aspf, rua) and draft policy testing before DNS changes, alongside a companion [SPF Checker](https://quorumproof.com/tools/spf-checker/) and full [Domain Security Audit](https://quorumproof.com/tools/domain-security-audit/) (DMARC, SPF, DNSSEC, CAA, SMTP TLS-RPT). No signup required.
 
+[Kit SRV Record Checker](https://kit.chcbz.net/tools/dns-srv-priority-group-readback/) - Group pasted SRV records by priority and flag mixed service names or a dot target alongside a host. Runs locally in the browser without DNS queries.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
