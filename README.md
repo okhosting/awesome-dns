@@ -183,6 +183,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Qiayan DNS Zone Migration Diff](https://tools.qiayanai.com/tools/dns-zone-migration-diff/) - Compare two BIND zone exports and flag added, removed, changed and TTL-only record sets in a CSV report.
 
+[SendTestLab Cold-Email Domain Checker](https://sendtestlab.com/cold-email-domain-checker/) - Free DNS-over-HTTPS (1.1.1.1) checker for MX, recursive RFC 7208 SPF 10-lookup count, DMARC, 6 common plus custom DKIM selectors, DNS-only MTA-STS, and BIMI, benchmarked against 1,371 active B2B startup domains. Zero domain logging, no signup required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
