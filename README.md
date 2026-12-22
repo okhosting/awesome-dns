@@ -183,6 +183,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Qiayan DNS Zone Migration Diff](https://tools.qiayanai.com/tools/dns-zone-migration-diff/) - Compare two BIND zone exports and flag added, removed, changed and TTL-only record sets in a CSV report.
 
+[ScrapingRabbit Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker) - Shows when a domain was first registered and its age in years, months and days. Reads the registry's RDAP record, with WHOIS for registries without RDAP. Free with a daily limit, no signup required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
