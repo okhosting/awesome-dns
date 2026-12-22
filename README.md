@@ -29,6 +29,7 @@ A curated list of open source tools, and free services, related to Domain Name S
 [NetworkWhois DNS Propagation](https://networkwhois.com/dns-propagation) - Check DNS propagation across multiple public resolvers and locations.
 [ARZHOST DNS Propagation Checker](https://arzhost.com/tools/dns-propagation-checker/) - Check and compare DNS records across multiple public resolvers and inspect resolver responses and status.
 [CheckIfSiteDown DNS Propagation](https://checkifsitedown.com/tools/dns-propagation) - Free DNS propagation checker that compares a domain's answers from 12 public resolvers and its own nameservers, plus a DNS record lookup (A, AAAA, MX, TXT, NS, CNAME, SOA, CAA, PTR) at /tools/dns-lookup. No signup required.
+[SecureXcel DNS Lookup](https://securexcel.com/tools/dns-lookup) - dig in a browser: A, AAAA, MX, TXT, CNAME, NS, SOA, CAA, PTR, SRV and DNSKEY. Compares the answer across five public resolvers, traces a name down from the root servers, and shows DNSSEC RRSIG records. No signup required.
 
 [digga](https://github.com/maaaathis/digga) - Free and open-source domain and infrastructure research toolkit for DNS, RDAP, WHOIS, subdomain discovery, email authentication, and TLS certificate inspection. No signup required. (GitHub)
 [Profundis](https://profundis.io/) - Search indexed DNS records and discover subdomains. Limited anonymous preview and free personal account; API and MCP access require a paid plan or credit pack.
