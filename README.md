@@ -109,6 +109,7 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Hivex DNS Propagation Checker](https://hivex.si/tools/dns-propagation) - Check whether a DNS change has reached 13 public resolvers run by different companies, side by side.
 
+[Karma.Domains Domain Expiry Checker](https://karma.domains/en/domain-expiry-checker/) - Free bulk domain expiry checker: up to 10 domains per run, showing domain status, expiry, creation and last-updated dates and days left from public RDAP/WHOIS records, with a copy-to-spreadsheet export. No signup required.
 [DomainCanary free tools](https://domaincanary.com/tools) - Free SPF, DKIM and DMARC checkers, SPF and DMARC record generators, a DMARC aggregate report reader, and an SPF change check that compares a proposed record with the published one before you publish it. No signup. Also a free remote MCP server for AI assistants.
 
 [SPF pre-flight Action](https://github.com/domaincanary/spf-preflight-action) - Open-source (MIT) GitHub Action for DNS kept in git (octoDNS, DNSControl, Terraform). Fails a pull request whose SPF record goes over 10 lookups, ends in +all, has a malformed term or includes a name with no SPF record, and warns when it removes senders.
@@ -184,6 +185,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 [Qiayan DNS Zone Migration Diff](https://tools.qiayanai.com/tools/dns-zone-migration-diff/) - Compare two BIND zone exports and flag added, removed, changed and TTL-only record sets in a CSV report.
 
 [HeloHub](https://helohub.com) - Free, ad-free DNS and email deliverability toolkit (A, AAAA, CNAME, MX, NS, TXT, SOA, SRV, CAA, SPF, DKIM, DMARC, PTR, concurrent 37-DNSBL blacklist check with 69 RBL delisting guides, and a zero-storage email header analyzer) powered by a dedicated Go + Unbound recursive resolver. No signup required.
+[ScrapingRabbit Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker) - Shows when a domain was first registered and its age in years, months and days. Reads the registry's RDAP record, with WHOIS for registries without RDAP. Free with a daily limit, no signup required.
+[SendTestLab Cold-Email Domain Checker](https://sendtestlab.com/cold-email-domain-checker/) - Free DNS-over-HTTPS (1.1.1.1) checker for MX, recursive RFC 7208 SPF 10-lookup count, DMARC, 6 common plus custom DKIM selectors, DNS-only MTA-STS, and BIMI, benchmarked against 1,371 active B2B startup domains. Zero domain logging, no signup required.
 
 ## Contributions welcome
 
