@@ -30,6 +30,7 @@ A curated list of open source tools, and free services, related to Domain Name S
 [ARZHOST DNS Propagation Checker](https://arzhost.com/tools/dns-propagation-checker/) - Check and compare DNS records across multiple public resolvers and inspect resolver responses and status.
 [CheckIfSiteDown DNS Propagation](https://checkifsitedown.com/tools/dns-propagation) - Free DNS propagation checker that compares a domain's answers from 12 public resolvers and its own nameservers, plus a DNS record lookup (A, AAAA, MX, TXT, NS, CNAME, SOA, CAA, PTR) at /tools/dns-lookup. No signup required.
 [SecureXcel DNS Lookup](https://securexcel.com/tools/dns-lookup) - dig in a browser: A, AAAA, MX, TXT, CNAME, NS, SOA, CAA, PTR, SRV and DNSKEY. Compares the answer across five public resolvers, traces a name down from the root servers, and shows DNSSEC RRSIG records. No signup required.
+[ArabyHost DNS Propagation Checker](https://arabyhost.com/en/tools/dns-propagation-checker/) - Free check of A, AAAA, CNAME, MX, NS and TXT records on 15 public resolvers in 9 countries, compared with the domain's own nameserver. In English, Arabic and French, no signup required.
 
 [digga](https://github.com/maaaathis/digga) - Free and open-source domain and infrastructure research toolkit for DNS, RDAP, WHOIS, subdomain discovery, email authentication, and TLS certificate inspection. No signup required. (GitHub)
 [Profundis](https://profundis.io/) - Search indexed DNS records and discover subdomains. Limited anonymous preview and free personal account; API and MCP access require a paid plan or credit pack.
@@ -41,6 +42,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 [Relaymetry](https://relaymetry.com/) - Free SPF, DKIM, DMARC and MTA-STS checker. Expands SPF includes to show the real DNS-lookup count and reports the specific fixes. No signup required.
 
 [Postmaster of Puppets](https://postmasterofpuppets.com/) - Free check of a domain's MX, SPF, DKIM and DMARC records that says whether anyone can send email as the domain, with the records that fix it. Open source (MIT), no signup required.
+
+[Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/) - Free no-signup DNS email deliverability (SPF, DMARC, DKIM, MX) & AI-search domain auditor with bulk CSV check and interactive SPF record merger.
 
 [DMARCPro](https://tools.postsyncapp.com) - Free, client-side RFC 9989 DMARC generator and RFC 7208 SPF merger with recursive 10-lookup tracker and live Cloudflare & Google DoH inspection. No signup required.
 
@@ -110,6 +113,7 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Hivex DNS Propagation Checker](https://hivex.si/tools/dns-propagation) - Check whether a DNS change has reached 13 public resolvers run by different companies, side by side.
 
+[Karma.Domains Domain Expiry Checker](https://karma.domains/en/domain-expiry-checker/) - Free bulk domain expiry checker: up to 10 domains per run, showing domain status, expiry, creation and last-updated dates and days left from public RDAP/WHOIS records, with a copy-to-spreadsheet export. No signup required.
 [DomainCanary free tools](https://domaincanary.com/tools) - Free SPF, DKIM and DMARC checkers, SPF and DMARC record generators, a DMARC aggregate report reader, and an SPF change check that compares a proposed record with the published one before you publish it. No signup. Also a free remote MCP server for AI assistants.
 
 [SPF pre-flight Action](https://github.com/domaincanary/spf-preflight-action) - Open-source (MIT) GitHub Action for DNS kept in git (octoDNS, DNSControl, Terraform). Fails a pull request whose SPF record goes over 10 lookups, ends in +all, has a malformed term or includes a name with no SPF record, and warns when it removes senders.
@@ -183,6 +187,11 @@ A curated list of open source tools, and free services, related to Domain Name S
 [Kit SRV Record Checker](https://kit.chcbz.net/tools/dns-srv-priority-group-readback/) - Group pasted SRV records by priority and flag mixed service names or a dot target alongside a host. Runs locally in the browser without DNS queries.
 
 [Qiayan DNS Zone Migration Diff](https://tools.qiayanai.com/tools/dns-zone-migration-diff/) - Compare two BIND zone exports and flag added, removed, changed and TTL-only record sets in a CSV report.
+
+[AnonymFlow DNS Leak Test](https://www.anonymflow.com/en/tools/dns-leak-test) - Free, no-signup browser test that runs four single-use lookups, names each DNS resolver that answered with its country and operator, and compares that country with your VPN exit IP, so a resolver outside the tunnel stands out. Available in English, French, German, Spanish, Italian and Portuguese.
+[HeloHub](https://helohub.com) - Free, ad-free DNS and email deliverability toolkit (A, AAAA, CNAME, MX, NS, TXT, SOA, SRV, CAA, SPF, DKIM, DMARC, PTR, concurrent 37-DNSBL blacklist check with 69 RBL delisting guides, and a zero-storage email header analyzer) powered by a dedicated Go + Unbound recursive resolver. No signup required.
+[ScrapingRabbit Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker) - Shows when a domain was first registered and its age in years, months and days. Reads the registry's RDAP record, with WHOIS for registries without RDAP. Free with a daily limit, no signup required.
+[SendTestLab Cold-Email Domain Checker](https://sendtestlab.com/cold-email-domain-checker/) - Free DNS-over-HTTPS (1.1.1.1) checker for MX, recursive RFC 7208 SPF 10-lookup count, DMARC, 6 common plus custom DKIM selectors, DNS-only MTA-STS, and BIMI, benchmarked against 1,371 active B2B startup domains. Zero domain logging, no signup required.
 
 ## Contributions welcome
 
