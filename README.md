@@ -184,6 +184,7 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Qiayan DNS Zone Migration Diff](https://tools.qiayanai.com/tools/dns-zone-migration-diff/) - Compare two BIND zone exports and flag added, removed, changed and TTL-only record sets in a CSV report.
 
+[HeloHub](https://helohub.com) - Free, ad-free DNS and email deliverability toolkit (A, AAAA, CNAME, MX, NS, TXT, SOA, SRV, CAA, SPF, DKIM, DMARC, PTR, concurrent 37-DNSBL blacklist check with 69 RBL delisting guides, and a zero-storage email header analyzer) powered by a dedicated Go + Unbound recursive resolver. No signup required.
 [ScrapingRabbit Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker) - Shows when a domain was first registered and its age in years, months and days. Reads the registry's RDAP record, with WHOIS for registries without RDAP. Free with a daily limit, no signup required.
 [SendTestLab Cold-Email Domain Checker](https://sendtestlab.com/cold-email-domain-checker/) - Free DNS-over-HTTPS (1.1.1.1) checker for MX, recursive RFC 7208 SPF 10-lookup count, DMARC, 6 common plus custom DKIM selectors, DNS-only MTA-STS, and BIMI, benchmarked against 1,371 active B2B startup domains. Zero domain logging, no signup required.
 
