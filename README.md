@@ -194,6 +194,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 [ScrapingRabbit Domain Age Checker](https://scrapingrabbit.com/free-tools/domain-age-checker) - Shows when a domain was first registered and its age in years, months and days. Reads the registry's RDAP record, with WHOIS for registries without RDAP. Free with a daily limit, no signup required.
 [SendTestLab Cold-Email Domain Checker](https://sendtestlab.com/cold-email-domain-checker/) - Free DNS-over-HTTPS (1.1.1.1) checker for MX, recursive RFC 7208 SPF 10-lookup count, DMARC, 6 common plus custom DKIM selectors, DNS-only MTA-STS, and BIMI, benchmarked against 1,371 active B2B startup domains. Zero domain logging, no signup required.
 
+[domains.fun For-Sale DNS](https://domains.fun/domain-for-sale-dns) - Free, browser-based generator for RFC 10023 `_for-sale` TXT records, with an optional HTTPS offer URL. No account or DNS access required.
+
 ## Contributions welcome
 
 If you wish to contribute to this list, just fork, make your changes and send me a pull request, I'll be happy to review all of your suggestions :)
