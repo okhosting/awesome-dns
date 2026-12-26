@@ -63,6 +63,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [admintoolkit.io](https://admintoolkit.io/) - Free, no-signup browser toolkit for DNS, DNSSEC, MX, SPF, DKIM, DMARC, BIMI, MTA-STS, TLS-RPT, DANE/TLSA, CAA and TLS certificate diagnostics.
 
+[Upwatchly DNS Lookup](https://upwatchly.com/tools/dns-lookup/) - Check a domain’s address, mail exchange and nameserver records in one view.
+
 [Nutilz DNS Lookup](https://nutilz.com/dns-lookup) - Free browser-based DNS record lookup tool (A/AAAA/MX/CNAME/NS/TXT/SOA) using DNS-over-HTTPS. No signup required.
 
 [17NAS DNS Check](https://17nas.com/dns-check.php) - Free browser-based DNS record lookup tool (A, AAAA, MX, TXT, etc.) for any domain. No signup required.
