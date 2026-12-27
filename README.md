@@ -49,6 +49,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [MyIPScan DKIM Checker](https://myipscan.net/tools/email-security/dkim-checker/) - Free DKIM lookup that checks 40 common selectors from the browser and reports key type, key length and revoked or test keys. No signup required.
 
+[AgencyX SPF, DKIM & DMARC Checker](https://agencyx.dev/tools/email-authentication-checker) - Free check of a domain's MX, SPF (including the 10-lookup limit), DKIM (20 common selectors) and DMARC records, with plain-English fixes and a shareable report. No signup required.
+
 [net-benchmark](https://github.com/net-benchmark/net-benchmark) - DNS/HTTP/SSL benchmarking CLI with DoH, DoT, DNSSEC validation and full timing breakdown.
 
 [Whisper](https://whisper.online) - Attribute any address or hostname from the IANA root: reverse DNS, public RDAP and DANE/TLSA pins in DNSSEC-signed DNS, plus a per-tenant DoH resolver with policy. Free API and an MCP server for AI assistants, no signup required.
