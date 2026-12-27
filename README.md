@@ -45,6 +45,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Domain Audit Free](https://domain-audit-free.timotheebusch.workers.dev/) - Free no-signup DNS email deliverability (SPF, DMARC, DKIM, MX) & AI-search domain auditor with bulk CSV check and interactive SPF record merger.
 
+[DomainPosture](https://domainposture.domainposture-hq.workers.dev/) - Free check of a domain's DMARC, SPF, DKIM, SSL/HTTPS and RDAP expiry, graded A-F with copy-paste fixes. No signup required.
+
 [DMARCPro](https://tools.postsyncapp.com) - Free, client-side RFC 9989 DMARC generator and RFC 7208 SPF merger with recursive 10-lookup tracker and live Cloudflare & Google DoH inspection. No signup required.
 
 [MyIPScan DKIM Checker](https://myipscan.net/tools/email-security/dkim-checker/) - Free DKIM lookup that checks 40 common selectors from the browser and reports key type, key length and revoked or test keys. No signup required.
