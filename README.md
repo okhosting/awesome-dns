@@ -109,6 +109,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [VPS Provider Network Report](https://vpshostreview.com/vps-provider-network-report) - Free weekly report on which VPS hosting companies sign their domains with DNSSEC and publish IPv6 (AAAA) records, alongside HTTP/3 and TLS readings.
 
+[Boring Utils CAA Checker](https://boringutils.com/tools/caa-record-checker) - Shows which CAA records apply to a hostname, including any from a parent domain or CNAME target, and compares which certificate authorities they allow for ordinary and wildcard certificates side by side. Free, no account.
+
 [Hivex DNS Lookup](https://hivex.si/tools/dns-lookup) - Free lookup of A, AAAA, CNAME, MX, NS, TXT, CAA and SOA records at once, with TTLs, no account.
 
 [Hivex DNS Propagation Checker](https://hivex.si/tools/dns-propagation) - Check whether a DNS change has reached 13 public resolvers run by different companies, side by side.
