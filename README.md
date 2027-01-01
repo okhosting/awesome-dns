@@ -18,6 +18,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [Linkora](https://linkora.top) - Free developer subdomains for side projects. One free hostname, no card required; point it at Vercel, GitHub Pages, a VPS, or a localhost service via a managed Cloudflare Tunnel.
 
+[nic.zonu.org](https://nic.zonu.org/) - Free subdomains on four suffixes (zonu.org, lo.mk, 0484848.xyz, 4242000.xyz) with authoritative PowerDNS, DNSSEC, DDNS (/nic/update), REST API, webhooks, automated DNS-01 TLS with API cert download, an ACME DNS-01 hook, public DNS/TLS/WHOIS diagnostics, and built-in site builder & hosting (Zonu Builder on builtwith.zonu.org or your own subdomain). Free: 3 subdomains (4+ chars, 12-month renewal, NS records) and 3 hosted sites (unlimited pages, 20 blocks), no phone/KYC. Optional Premium ($3/mo or $18/yr): 10 domains, 50 sites (42 blocks, 14 themes), 17 DNS types, full WHOIS privacy proxy, and optional custom-domain email via roxm.top.
+
 [Zilore](https://zilore.com/) - A fast, reliable, and globally accessible DNS hosting service maintained by a team of experts, with amazing capabilities
 
 [ClouDNS](https://www.cloudns.net/) - ClouDNS makes your DNS faster and secure with Global Anycast DNS Network
