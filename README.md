@@ -118,6 +118,8 @@ A curated list of open source tools, and free services, related to Domain Name S
 
 [SPF pre-flight Action](https://github.com/domaincanary/spf-preflight-action) - Open-source (MIT) GitHub Action for DNS kept in git (octoDNS, DNSControl, Terraform). Fails a pull request whose SPF record goes over 10 lookups, ends in +all, has a malformed term or includes a name with no SPF record, and warns when it removes senders.
 
+[bulktechstack-cli](https://github.com/HLong93/bulktechstack/tree/main/packages/cli) - Read domain names from TXT or CSV and export MX, SPF and DMARC evidence as CSV or JSON.
+
 [Pharos Email free tools](https://pharos.email/tools) - Free SPF checker that counts DNS lookups against the limit of 10 and shows which include uses them, a DMARC checker that resolves a policy inherited from the parent domain, a one-pass SPF, DKIM, DMARC, BIMI, MX and reverse DNS check, and an SMTP bounce code reference. No signup.
 
 [SPF Lookup Limit Checker](https://daniele-michelin.com/en/tools/spf-lookup-checker/) - Free SPF checker that counts the DNS lookups against the limit of 10, shows which include uses them and offers an embeddable live badge. No account, nothing stored.
